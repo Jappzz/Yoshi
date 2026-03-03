@@ -1,0 +1,30 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 35px 79px 20px 79px;
+    align-items: center;
+    border-bottom: 1px solid var(--color-primary);
+
+    & > button{
+        margin: 0;
+        height: 100%;
+        border: none;
+        background-color: transparent;
+        &:hover{
+            cursor: pointer;
+        }
+    }
+    & > button > img{
+        width: 25px;
+        padding: 0;
+        fill: var(--color-primary);
+    }
+}
+
+.logo{
+    color: var(--color-primary);
+    font-size: 30px;
+    &:hover{
+        cursor: pointer;
+    }
+}

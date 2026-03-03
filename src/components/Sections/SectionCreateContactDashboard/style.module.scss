@@ -1,0 +1,47 @@
+.section {
+    padding: 40px 60px 60px 60px;
+    &>p{
+        color: var(--color-primary);
+        font-size: 25px;
+        font-weight: bold;
+    }
+}
+
+.form {
+    background-color: var(--backgroundSection);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 32px;
+    border-radius: 8px;
+
+    &>div{
+        display: flex;
+        gap: 10px;
+    }
+    &>div>input {
+        border: none;
+        border-bottom: 1px solid white;
+        outline: none;
+        background-color: transparent;
+        color: white;
+    }
+
+    &>div>label{
+        color: var(--white);
+        font-size: 15px;
+        font-weight: bold;
+    }
+    &>button{
+        padding: 7px 40px;
+        border: none;
+        background-color: var(--color-primary);
+        border-radius: 8px;
+        color: var(--white);
+        font-size: 13px;
+        font-weight: bold;
+        &:hover{
+            cursor: pointer;
+        }
+    }
+}

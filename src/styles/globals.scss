@@ -1,0 +1,18 @@
+:root{
+    --color-primary: #37C756;
+    --white: #FFFFFF;
+    --backgound: #2B2A2A;
+    --color-secondary: #2a9541;
+    --backgroundSection: #353535;
+    --overlay:#12121486;
+    --red-exit: #EA0B0B;
+}
+
+main, body{
+    background-color: var(--backgound);
+    margin: 0;
+}
+body {
+    font-family: 'Inter', sans-serif;
+}
+  

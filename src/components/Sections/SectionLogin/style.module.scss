@@ -1,0 +1,77 @@
+.section_container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.form_container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap:40px;
+    &>button{
+        padding: 6px 80px;
+        color: var(--white);
+        font-size: 20px;
+        font-weight: bold;
+        background-color: var(--color-primary);
+        border: none;
+        border-radius: 8px;
+    }
+}
+
+.div_container{
+    border: 1px solid var(--color-primary);  
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    width: 300px;
+    height: 150px;
+    &>div{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        &>p{
+            font-size: 10px;
+            color: var(--red-exit);
+        }
+    }
+    &>div>input{
+        border: none;
+        border-bottom: 1px solid white;
+        outline: none;
+        background-color: transparent;
+        color: white;
+        width: 282px;
+        font-size: 13px;
+        font-weight: bold;
+    }
+    &>div>label{
+        color: var(--white);
+        font-size: 13px;
+        font-weight: bold;
+    }
+}
+
+.paragraph{
+    padding-top: 15px;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: bold;
+}
+.button_register{
+    padding: 6px 50px;
+    color: var(--white);
+    font-size: 20px;
+    font-weight: bold;
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: 8px;
+}
+button:hover{
+    cursor: pointer;
+    background-color: var(--color-secondary);
+    transition: 0.3s  ;
+}

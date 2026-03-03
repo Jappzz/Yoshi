@@ -1,0 +1,84 @@
+.button_back{
+    background-color: transparent;
+    padding: 0; 
+    margin-left: 80px;
+    border: none;
+    &>img{
+        width: 81px;
+        height: 67px;
+    }
+
+    &:hover{
+        cursor: pointer;
+    }
+}
+.div_container{
+    padding: 0 350px 0 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+
+    &>div>h1{
+        color: var(--white);
+        font-size: 32px;
+        font-weight: bold;
+        margin: 0;
+    }
+    &>div>span{
+        color: var(--color-primary);
+        font-size: 14px;
+    }
+
+}
+.span_button{
+    &:hover{
+        cursor: pointer;
+    }
+}
+
+.form_container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 30px;
+
+    &>div{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        &>p{
+            color: var(--color-secondary);
+        }
+        &>label{
+            color: var(--white);
+            font-size: 20px;
+            font-weight: bold;
+        }
+        &>input{
+            border: none;
+            border-bottom: 1px solid white;
+            outline: none;
+            background-color: transparent;
+            color: white;
+            font-size: 17px;
+        }
+    }
+    &>button{
+        width: 220px;
+        padding: 8px 82px;
+        background-color: var(--color-primary);
+        border: none;
+        border-radius: 8px;
+        color: var(--white);
+        font-size: 20px;
+        font-weight: bold;
+
+        &:hover{
+            cursor: pointer;
+            background-color: var(--color-secondary);
+        }
+        
+        
+    }
+}

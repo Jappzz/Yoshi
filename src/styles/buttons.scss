@@ -1,0 +1,17 @@
+.buttons{
+    width: 226px;
+    height: 39px;
+    border-radius: 8px;
+    text-align: center;
+    background-color: var(--color-primary);
+    color: var(--white);
+    border: none;
+    cursor: pointer;
+    font-family: 'Inter';
+    font-size: 20px;
+    transition: 0.3s;
+
+}
+.buttons:hover{
+    background-color: var(--color-secondary);
+}

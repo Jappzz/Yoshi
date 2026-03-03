@@ -1,0 +1,45 @@
+.li{
+    display: flex;
+    background-color: var(--backgroundSection);
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    border-radius: 8px;
+
+    &>div{
+        display: flex;
+
+        &>button{
+            background-color: transparent;
+            height: 25px;
+            border: none;
+            &:hover{
+                cursor: pointer;
+            }
+        }
+        &>button>img{
+            width: 20px;  
+
+        }
+    }
+    
+}
+.infos{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    
+    &>h3{
+        font-size: 15px;
+        font-weight: bold;
+        color: var(--white);
+    }
+}
+.div_buttons{
+    display: flex;
+    gap: 15px;
+}
+
+.logo_trash{
+    width: 5px;
+}

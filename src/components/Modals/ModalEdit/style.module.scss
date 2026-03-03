@@ -1,0 +1,91 @@
+.overlayBox{
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--overlay);
+
+}
+.header_container{
+    display: flex;
+    width: 500px;
+    background-color: var(--backgound);
+    justify-content: space-between;
+    padding: 15px 30px 20px 30px;
+    align-items: center;
+    border: 1px solid var(--color-primary);
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+
+    &>h3{
+        color: var(--color-primary);
+        font-size: 20px;
+        font-weight: bold;
+    }
+    &>button{
+        padding: 0;
+        height: 20px;
+        color: var(--white);
+        background-color: transparent;
+        border: none;
+        font-size: 20px;
+        font-weight: bold;
+
+        &:hover{
+            cursor: pointer;
+        }
+    }
+}
+
+.form_container{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--backgound);
+    height: 330px;
+    padding: 0 30px;
+    gap:30px;
+    position: relative;
+    border: 1px solid var(--color-primary);
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    &>div{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    &>div>label{
+        color: var(--white);
+        font-size: 15px;
+        font-weight: bold;
+    }
+    &>div>input{
+        border: none;
+        font-size: 17px;
+        border-bottom: 1px solid var(--white); 
+        outline: none; 
+        background-color: transparent;
+        color: var(--white);
+    }
+    &>button{
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        margin-bottom: 30px;
+        margin-right: 30px;
+        background-color: var(--color-primary);
+        border: none;
+        padding: 10px 40px;
+        border-radius: 8px;
+        color: var(--white);
+        font-size: 15px;
+        font-weight: bold;
+
+        &:hover{
+            cursor: pointer;
+        }
+    }
+}
